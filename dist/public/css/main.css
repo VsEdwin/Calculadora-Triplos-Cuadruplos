@@ -1,0 +1,37 @@
+body {
+        background: linear-gradient(135deg, #f0f4ff, #eaf3ff);
+      }
+      .card {
+        border-radius: 15px;
+      }
+      .table-modern {
+        border-collapse: separate;
+        border-spacing: 0 6px;
+      }
+      .table-modern thead th {
+        background: #0d6efd;
+        color: white;
+        border: none;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+      }
+      .table-modern tbody tr {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+      .table-modern tbody td {
+        vertical-align: middle;
+      }
+      .table-modern tbody tr:hover {
+        background-color: #f5f9ff;
+        transform: scale(1.01);
+        transition: 0.2s;
+      }
+      #resultado {
+        border: 2px dashed #0d6efd;
+        border-radius: 10px;
+      }
+      #historial li {
+        border-radius: 8px;
+      }
